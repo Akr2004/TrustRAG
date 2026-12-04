@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Datasets
+data/raw/*
+data/processed/*
+data/evaluation/*
+
+# API keys
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector database
+chroma_db/
+
+# Experiment tracking
+mlruns/
+mlartifacts/
+
+# Model checkpoints
+checkpoints/
+
+# Testing
+.pytest_cache/
+
+# Preserve empty folders
+!.gitkeep
